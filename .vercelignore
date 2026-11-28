@@ -1,0 +1,7 @@
+.env
+.env.*
+.superpowers/
+.git/
+node_modules/
+dist/
+*.log

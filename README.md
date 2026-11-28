@@ -88,6 +88,16 @@ Evaluation waits 65 seconds between cases by default to stay within a low token-
 
 ## Run the production build
 
+### Vercel static deployment
+
+Import this repository into an existing Vercel Hobby project/account, with repository root `./` and framework **Vite**. The tracked `vercel.json` fixes installation to `npm ci`, build to `npm run build`, and output to `dist`. Leave environment variables empty: the hosted workspace needs no API key, database, or server functions. Only the static browser app is published; the optional Express/Groq development API is not deployed.
+
+The free Hobby plan has usage limits and is restricted to personal, non-commercial use. See [Vercel's Hobby plan](https://vercel.com/docs/plans/hobby). Public commercial use needs a separate hosting decision. Do not enable paid upgrades or add-ons for this deployment.
+
+Saved projects are specific to the site's browser origin. To move a project from localhost, export its JSON there and import it on the live site. Uploads and agreement text remain in the visitor's browser.
+
+### Local production server
+
 ```sh
 npm run build
 npm start
