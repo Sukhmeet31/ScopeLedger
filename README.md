@@ -2,6 +2,8 @@
 
 **Good work. Clear terms.** A workspace for freelancers to turn an agreement into a cited project brief, check a client's new request, and prepare a reply they can edit.
 
+**[Try ScopeLedger live](https://scopeledger.tigersheroff6.chatgpt.site/)** for free. No login or API key required. Start with the sample project or select **Use your agreement** to work with your own file in your browser.
+
 The first version connects three practical steps: **agreement → scope check → conversation**. Your own agreements work without an API key or AI account. Local word matching suggests passages; you read the source, confirm terms, and record scope decisions. There is no legal risk score, accuracy percentage, or automatic approval.
 
 ![ScopeLedger local workspace with editable terms and exact source evidence](docs/images/scopeledger-local.jpg)
